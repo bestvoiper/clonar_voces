@@ -23,3 +23,8 @@ wheels/
 venv/
 env/
 venv_qwen/
+Qwen3-TTS-12Hz-1.7B-Base/
+models/
+*.pt
+*.bin
+*.safetensors
